@@ -91,7 +91,7 @@ Python · pandas · NumPy · matplotlib · mplfinance · yfinance · scikit-lear
 - Stock prices are genuinely hard to predict. Results from later weeks should be read with that in mind
 
 ## 🔗 Links
-- LinkedIn posts: [Week 1](ADD_LINK) · [Week 2](ADD_LINK)
+- LinkedIn posts: [Week 1](https://www.linkedin.com/feed/update/urn:li:activity:7539616227460018177/) · [Week 2](https://www.linkedin.com/feed/update/urn:li:activity:7542602969377218560/)
 - GitHub: [@Rohan33833](https://github.com/Rohan33833)
 
 ## 📄 Disclaimer
