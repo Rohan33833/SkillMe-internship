@@ -149,7 +149,7 @@ Python · pandas · NumPy · matplotlib · mplfinance · yfinance · scikit-lear
 - Live data can occasionally be unavailable or rate-limited; the app shows an error message when that happens
 
 ## 🔗 Links
--LinkedIn posts: [Week 1](https://www.linkedin.com/feed/update/urn:li:activity:7539616227460018177/) · [Week 2](https://www.linkedin.com/feed/update/urn:li:activity:7542602969377218560/) · [Week 3](https://www.linkedin.com/feed/update/urn:li:activity:7542609808995008512/) · [Week 4](ADD_LINK)
+-LinkedIn posts: [Week 1](https://www.linkedin.com/feed/update/urn:li:activity:7539616227460018177/) · [Week 2](https://www.linkedin.com/feed/update/urn:li:activity:7542602969377218560/) · [Week 3](https://www.linkedin.com/feed/update/urn:li:activity:7542609808995008512/) · [Week 4](https://www.linkedin.com/feed/update/urn:li:activity:7542626678955544576/)
 - GitHub: [@Rohan33833](https://github.com/Rohan33833)
 
 ## 📄 Disclaimer
